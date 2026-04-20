@@ -1,0 +1,60 @@
+body {
+    padding-top: 20px;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* Hero section */
+.hero-section {
+    background: linear-gradient(135deg, #1a1816 0%, #2c2925 60%, #3d2e24 100%);
+    padding: 80px 0;
+    position: relative;
+}
+
+/* Zonas */
+.zona-card img {
+    transition: transform 0.3s ease;
+}
+.zona-card:hover img {
+    transform: scale(1.05);
+}
+.zona-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);
+}
+
+/* Cards inmuebles */
+.card {
+    transition: box-shadow 0.2s;
+}
+.card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: -0.5px;
+}
+
+/* Precio destacado */
+.precio-destac {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+/* Páginas de error */
+.error-page {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.error-page h1 {
+    font-size: 5rem;
+    font-weight: 700;
+    color: #dee2e6;
+}
